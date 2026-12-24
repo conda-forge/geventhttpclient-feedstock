@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.6.3"
+  version: "2.7.0"
 
 package:
   name: geventhttpclient
@@ -11,10 +11,10 @@ package:
 source:
   # pypi doesn't consistently have `tests``
   - url: https://pypi.org/packages/source/g/geventhttpclient/geventhttpclient-${{ version }}.tar.gz
-    sha256: 261f10aa55fde83eab4c181a20fa3c01764d8049d4010967d2593ed6b1b074b6
+    sha256: 4c7ab074d0192862abc87136468b6936314f91be400ac4f20306460cf7d680e3
     target_directory: dist
   - url: https://github.com/geventhttpclient/geventhttpclient/archive/refs/tags/${{ version }}.tar.gz
-    sha256: c87e817cab1d5011bfdcfe7f23471ab5a7b9945dbf3ef036dfb29b68e9ef1366
+    sha256: a3919c4bec6c543ec15587bc181611fec6d4772dc9766814dca6e08c56dafda9
     target_directory: src
 
 build:
