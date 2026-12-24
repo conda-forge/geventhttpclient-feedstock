@@ -10,7 +10,7 @@ package:
 
 source:
   # pypi doesn't consistently have `tests``
-  - url: https://pypi.org/packages/source/g/geventhttpclient/geventhttpclient-${{ version }}.tar.gz
+  - url: https://files.pythonhosted.org/packages/source/g/geventhttpclient/geventhttpclient-${{ version }}.tar.gz
     sha256: 4c7ab074d0192862abc87136468b6936314f91be400ac4f20306460cf7d680e3
     target_directory: dist
   - url: https://github.com/geventhttpclient/geventhttpclient/archive/refs/tags/${{ version }}.tar.gz
@@ -70,7 +70,9 @@ tests:
         - coverage
         - dpkt
         - httplib2
+        - httpx
         - pytest
+        - pytest-rerunfailures
         - requests
         - urllib3
     script:
